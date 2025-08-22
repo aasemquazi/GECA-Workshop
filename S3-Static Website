@@ -1,0 +1,31 @@
+#################################################################
+                     Workshop Content
+#################################################################
+
+
+Link for S3 static website
+https://drive.google.com/file/d/199VRnHqk9Vu9_D_irfA4frrnIVark0kG/view?usp=sharing
+
+
+
+-->> Bucket Policy
+
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "PublicReadGetObject",
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": [
+                "s3:GetObject"
+            ],
+            "Resource": [
+                "arn:aws:s3:::<Bucket-Name>/*"
+            ]
+        }
+    ]
+}
+
+
+######################################################################
