@@ -1,3 +1,5 @@
+
+
 #################################################################
                      Workshop Content
 #################################################################
@@ -27,5 +29,17 @@ https://drive.google.com/file/d/199VRnHqk9Vu9_D_irfA4frrnIVark0kG/view?usp=shari
     ]
 }
 
-
 ######################################################################
+
+---** CloudWatch Alarm **---
+
+$ sudo apt update
+
+$ sudo apt install stress -y
+
+$ stress --cpu 1 --timeout 600
+
+
+
+
+
