@@ -1,0 +1,41 @@
+##################################################
+          Mini Project- Two-Teir App
+##################################################
+
+
+---** Launch RDS (MySQL Database) **---
+
+Go to RDS Console → Create Database
+    Engine: MySQL
+    Free Tier template
+    DB Identifier: geca-db
+    Username: admin
+    Password: Password123
+    Public Access: No (private)
+    Create new RDS-SG security group
+
+---** Setup Python Flask on EC2 **---
+
+sudo apt update -y
+sudo apt install -y python3 python3-pip python3-venv
+pip3 install flask mysql-connector-python
+
+mkdir ~/flaskapp && cd ~/flaskapp
+python3 -m venv venv
+source venv/bin/activate
+pip install flask mysql-connector-python
+
+sudo apt update -y
+sudo apt install -y mysql-client
+
+mysql -h <RDS-ENDPOINT> -u admin -p
+    SHOW DATABASES;
+    CREATE DATABASE `geca-db`;
+    EXIT;
+
+nano app.py
+(Enter the code and save)
+
+python app.py
+Go to browser:
+http://<EC2-PUBLIC-IP>:5000
